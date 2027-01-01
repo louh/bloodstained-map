@@ -14,7 +14,7 @@
   "dependencies": {
     "@turf/bbox": "7.4.0",
     "downshift": "9.4.1",
-    "es-toolkit": "1.53.2",
+    "es-toolkit": "1.54.0",
     "howler": "2.2.4",
     "leaflet": "1.9.4",
     "leaflet-draw": "1.0.4",
